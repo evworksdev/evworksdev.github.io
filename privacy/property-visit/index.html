@@ -51,7 +51,7 @@
 <body>
 <main>
   <h1>דף ביקור — מדיניות פרטיות</h1>
-  <p class="sub">עודכן ב-30 באוקטובר 2026</p>
+  <p class="sub">עודכן ב-4 בדצמבר 2026</p>
 
   <p class="headline">האפליקציה אינה אוספת מידע, אינה משתפת מידע, ואין לה שרת. מפתח
   האפליקציה אינו מקבל דבר.</p>
@@ -60,13 +60,16 @@
   <ul>
     <li><strong>תשובות הטופס</strong> — נשמרות במכשיר בלבד, במסד נתונים פרטי של האפליקציה.</li>
     <li><strong>התמונות</strong> — נשמרות בגלריית המכשיר, בתיקייה <code>DCIM/דף ביקור</code>.
-    הן נשארות במכשיר גם אם האפליקציה תוסר.</li>
+    הן נשארות במכשיר גם אם האפליקציה תוסר.<br>
+    <strong>באייפון</strong> התמונות נשמרות בתוך האפליקציה עצמה, ולא באפליקציית התמונות.
+    הסרת האפליקציה מוחקת אותן; ייצוא הארכיון בהגדרות הוא הדרך לשמור אותן או להעבירן.</li>
     <li><strong>כתובת המייל למשלוח</strong> — נשמרת במכשיר בלבד, ומשמשת רק כדי למלא מראש את
     שדה הנמען באפליקציית הדואר.</li>
     <li><strong>קבצי ה-PDF</strong> — נוצרים במכשיר ונמחקים אוטומטית לאחר 30 יום. המקור —
     התשובות והתמונות — נשאר.</li>
     <li><strong>גיבוי</strong> — נתוני האפליקציה אינם נכללים בגיבוי הענן של Google. בהעברה
-    ישירה ממכשיר למכשיר הם עוברים יחד עם האפליקציה, כמו שאר הקבצים שלכם.</li>
+    ישירה ממכשיר למכשיר הם עוברים יחד עם האפליקציה, כמו שאר הקבצים שלכם.
+    <strong>באייפון</strong> הביקורים והתמונות אינם נכללים בגיבוי iCloud ובגיבוי למחשב.</li>
   </ul>
 
   <h2>מה נשלח, ולאן</h2>
@@ -80,7 +83,7 @@
     את הנכס. היא מתבקשת ברגע שנלחץ כפתור הצילום, ולא לפני כן.</li>
     <li>אין בקשת הרשאת מיקום. המצפן מציג צפון מגנטי, שאינו דורש מיקום.</li>
     <li>אין בקשת הרשאת אחסון. התמונות נשמרות דרך מנגנון המדיה של אנדרואיד, שאינו דורש
-    הרשאה.</li>
+    הרשאה. באייפון הן נשמרות באחסון של האפליקציה, וגם שם לא נדרשת הרשאה.</li>
   </ul>
 
   <h2>ילדים</h2>
@@ -96,20 +99,25 @@
     <ul>
       <li><strong>Form answers</strong> stay on the device, in the app's private database.</li>
       <li><strong>Photos</strong> are written to the device's own gallery, under
-      <code>DCIM/דף ביקור</code>, and remain there even if the app is uninstalled.</li>
+      <code>DCIM/דף ביקור</code>, and remain there even if the app is uninstalled.
+      <strong>On iPhone</strong> photos are kept inside the app itself, not in the Photos
+      library. Deleting the app deletes them; the archive export in Settings is how to keep
+      or move them.</li>
       <li><strong>The recipient email address</strong> is stored on the device only, and is
       used to pre-fill the recipient field in whichever mail app the user picks.</li>
       <li><strong>Generated PDFs</strong> are created on the device and pruned after 30
       days. The originals they were made from are kept.</li>
       <li><strong>Backup:</strong> the app's data is excluded from Google cloud backup. A
-      direct device-to-device transfer carries it along with the rest of your files.</li>
+      direct device-to-device transfer carries it along with the rest of your files.
+      <strong>On iPhone</strong> visits and photos are excluded from iCloud and computer
+      backups.</li>
     </ul>
     <p>At the end of a visit the app prepares two PDFs and hands them to the user's own mail
     app. The message is then sent by the user, from their own account. The app makes no
     network requests of any kind — it does not declare the internet permission.</p>
     <p><strong>Permissions:</strong> camera only, requested at the moment the camera button
     is first pressed. No location (the compass uses magnetic north). No storage permission
-    (photos go through MediaStore).</p>
+    (photos go through MediaStore on Android, and into the app's own storage on iPhone).</p>
     <p>Questions: <a href="mailto:eyal.vosk@evinced.net">eyal.vosk@evinced.net</a></p>
   </div>
 
