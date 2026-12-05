@@ -19,7 +19,7 @@
 </head>
 <body>
 <h1>Proteus — Privacy Policy</h1>
-<p class="muted">Effective date: <strong>4 December 2026</strong></p>
+<p class="muted">Effective date: <strong>5 December 2026</strong></p>
 
 <p>Proteus is a protein &amp; calorie tracker for Android and iPhone. Your food logs stay on your
 device — we operate no server and have no accounts. Proteus does, however, show
@@ -39,7 +39,8 @@ choices you have.</p>
   meaningful way data leaves your device without you typing anything.</li>
   <li><strong>Food searches you type are sent to nutrition services</strong> to look up
   values.</li>
-  <li><strong>On Android, you can remove the ads</strong> with a one-time in-app purchase.</li>
+  <li><strong>You can remove the ads</strong> with a one-time in-app purchase, on Android
+  and on iPhone.</li>
   <li><strong>On iPhone, Apple asks your permission</strong> before Google may use your
   device's advertising identifier. Saying no still works — ads just aren't personalized.</li>
 </ul>
@@ -63,8 +64,8 @@ Android settings).
 Because we hold nothing, there is no server-side copy to request or erase.</p>
 
 <h2>Advertising</h2>
-<p>Proteus shows ads served by <strong>Google AdMob</strong>: a banner ad and, at most
-once per day on launch, a full-screen app-open ad.</p>
+<p>Proteus displays a banner ad, served by <strong>Google AdMob</strong>. It may also
+show, at most once per day on launch, a full-screen app-open ad.</p>
 <p>To serve and measure ads, and to detect fraud, Google and its ad partners collect
 and process the following — this list follows Google's own disclosure for the Mobile
 Ads SDK:</p>
@@ -126,17 +127,25 @@ information from sites or apps that use our services</a>.</p>
     this at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</td>
   </tr>
   <tr>
-    <td><strong>Remove ads (Android)</strong></td>
-    <td>A one-time in-app purchase permanently removes all ads from the app. If you
-    buy it, the transaction is handled entirely by <strong>Google Play</strong> — we never
-    receive or store your name, card, or billing details. We only learn that this
-    installation is entitled to an ad-free experience.</td>
+    <td><strong>Remove ads</strong></td>
+    <td>A one-time in-app purchase permanently removes all ads from the app. The
+    transaction is handled entirely by <strong>Google Play</strong> (Android) or by
+    <strong>Apple</strong> (iPhone) — we never receive or store your name, card, or
+    billing details. The app only learns, on your device, that you are entitled to an
+    ad-free experience, and keeps that as a setting on the device; the app does not send
+    it to us or to anyone else (we have no server to send it to). Like the app's other
+    settings, it can be part of your own device backup (see "Data stored on your device"). Once the purchase is known
+    to the app, it stops requesting ads; on iPhone it also stops asking for ad consent
+    and for tracking permission. On a new or freshly reinstalled device the app first
+    has to ask Google Play or the App Store whether you own the purchase; until that
+    answer arrives a consent or tracking prompt can appear, or an ad can be requested.
+    On iPhone, <em>Restore purchases</em> re-checks with the App Store on request.</td>
   </tr>
 </table>
 
 <h2>Network use and third parties</h2>
-<p>Apart from ads, Proteus contacts the network only to look up information you ask
-for. Most food lookups are answered <strong>offline</strong> from a public-domain USDA
+<p>Apart from ads, Proteus contacts the network to look up information you ask for
+and, at launch, to ask the app store whether you own "Remove ads". Most food lookups are answered <strong>offline</strong> from a public-domain USDA
 FoodData Central dataset bundled inside the app — no request leaves your device.
 When a food isn't in that dataset, or when you save a default food:</p>
 <table>
@@ -166,7 +175,9 @@ When a food isn't in that dataset, or when you save a default food:</p>
     <td><a href="https://www.apple.com/app-store/">Apple App Store</a></td>
     <td>Standard iOS requests</td>
     <td>iPhone only: show Apple's built-in "rate this app" prompt (handled entirely by
-    iOS — we never see whether or how you rated)</td>
+    iOS — we never see whether or how you rated); and check for, process and restore a
+    "Remove ads" purchase. Apple handles the payment; the app receives no payment
+    details and sends information about the purchase to no one</td>
   </tr>
 </table>
 <p>These requests are sent over HTTPS and contain only the search text plus what the
