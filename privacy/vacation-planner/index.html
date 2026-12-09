@@ -22,11 +22,12 @@
      as a copy at evworksdev/evworksdev.github.io → /privacy/vacation-planner/.
      Edit here, then copy. -->
 <h1>Vacation Planner — Privacy Policy</h1>
-<p class="muted">Effective date: <strong>1 December 2026</strong> ·
+<p class="muted">Effective date: <strong>8 December 2026</strong> ·
 App: <code>com.evworks.vacationplanner</code> · Publisher: EVWorks.Dev</p>
 
 <p>Vacation Planner tracks flight prices for trips you save and notifies you when a
-fare drops under your budget. To do that it needs an account and has to store your
+fare drops under your budget. It is available for Android (Google Play) and iPhone
+(App Store). To do that it needs an account and has to store your
 saved searches on our server. The app is free and shows ads. This policy explains
 what we store, who else sees any of it, what the ad provider collects, and how to
 delete it.</p>
@@ -40,7 +41,8 @@ delete it.</p>
   dates and currency only — never your email, name or account ID.</li>
   <li><strong>Push notifications use Firebase Cloud Messaging</strong> (Google).</li>
   <li><strong>The app shows ads via Google AdMob.</strong> Google receives your
-  device's advertising ID and technical data to serve them; your searches and
+  device's advertising ID (on iPhone, only if you allow tracking) and technical data
+  to serve them; your searches and
   account are never shared with Google or any ad partner.</li>
   <li><strong>You can remove the ads</strong> with a one-time in-app purchase.</li>
   <li><strong>No analytics of our own</strong>, and we never sell data.</li>
@@ -75,7 +77,7 @@ delete it.</p>
   </tr>
   <tr>
     <td><strong>Push token</strong> (a random ID issued by Firebase for your
-    device) and platform (Android)</td>
+    device) and platform (Android or iOS)</td>
     <td>Delivering price alerts to your phone</td>
     <td>You delete your account, or the token stops working</td>
   </tr>
@@ -125,8 +127,9 @@ row-level security.</p>
     <td>Show and measure ads</td>
   </tr>
   <tr>
-    <td><a href="https://policies.google.com/privacy">Google Play</a></td>
-    <td>Standard Play requests</td>
+    <td><a href="https://policies.google.com/privacy">Google Play</a> (Android) or
+    <a href="https://www.apple.com/legal/privacy/">Apple's App Store</a> (iPhone)</td>
+    <td>Standard store requests</td>
     <td>Process a "Remove ads" purchase if you make one, and check whether you own it</td>
   </tr>
 </table>
@@ -143,8 +146,10 @@ and process the following — this list follows
 <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's
 own disclosure</a> for the Mobile Ads SDK:</p>
 <ul>
-  <li><strong>Identifiers</strong> — your device's Android advertising ID (resettable
-  and deletable by you) and its app set ID;</li>
+  <li><strong>Identifiers</strong> — on Android, your device's advertising ID
+  (resettable and deletable by you) and its app set ID; on iPhone, the advertising
+  identifier (IDFA) <em>only if you tap "Allow" when iOS asks whether the app may
+  track you</em>, otherwise none, plus Apple's vendor identifier for this app;</li>
   <li><strong>IP address</strong>, which can be used to estimate your device's general
   location;</li>
   <li><strong>Product interactions</strong> — app launches, taps and ad views;</li>
@@ -166,16 +171,22 @@ partner</strong> — the advertising SDK has no access to them.</p>
   with a privacy law covering this, use the same <strong>Privacy options</strong> entry
   to tell us not to "sell" or "share" your information for targeted advertising. Ads
   keep showing; they stop being targeted using your information.</li>
+  <li><strong>Tracking on iPhone:</strong> the first time ads are about to load, iOS
+  asks whether Vacation Planner may track you. Ads show either way; if you choose
+  "Ask App Not to Track" they are not personalised using the advertising identifier.
+  Change it any time in iPhone Settings → Privacy &amp; Security → Tracking.</li>
   <li><strong>Reset or delete your advertising ID:</strong> Android → Settings →
   Privacy → Ads (the exact path varies by device).</li>
 </ul>
 
 <h3>Removing ads</h3>
 <p>A one-time in-app purchase permanently removes all ads. The transaction is handled
-entirely by <strong>Google Play</strong>: we never receive or store your name, card or
-billing details. The app only learns from Google Play that you own the purchase, and
+entirely by <strong>Google Play</strong> or, on iPhone, the <strong>App Store</strong>:
+we never receive or store your name, card or billing details. The app only learns
+from the store that you own the purchase, and
 remembers that on your device; it is not linked to your Vacation Planner account.
-After that the app stops requesting ads.</p>
+After that the app stops requesting ads. <strong>Restore purchases</strong> in
+Settings brings it back on a new phone or after reinstalling.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -213,7 +224,7 @@ search, as described above.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be posted at this URL with a new
 effective date, and material changes will be reflected in the app's Google Play Data
-Safety declaration.</p>
+Safety declaration and its App Store privacy details.</p>
 
 <h2>Contact</h2>
 <p>EVWorks.Dev — <a href="mailto:evworks.dev@gmail.com">evworks.dev@gmail.com</a>.</p>
