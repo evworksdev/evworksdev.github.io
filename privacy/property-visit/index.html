@@ -42,8 +42,9 @@
     padding-inline-start: 1rem;
     font-weight: 600;
   }
-  .en { direction: ltr; text-align: left; border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1.5rem; }
-  .en ul { padding-inline-start: 1.25rem; }
+  .ltr { direction: ltr; text-align: left; border-top: 1px solid var(--rule); margin-top: 2.5rem; padding-top: 1.5rem; }
+  .ltr ul { padding-inline-start: 1.25rem; }
+  nav { font-size: 0.9375rem; margin: 0 0 1.5rem; }
   footer { color: var(--muted); font-size: 0.875rem; margin-top: 2rem; }
   code { font-family: ui-monospace, Menlo, monospace; font-size: 0.9em; }
 </style>
@@ -51,7 +52,8 @@
 <body>
 <main>
   <h1>דף ביקור — מדיניות פרטיות</h1>
-  <p class="sub">עודכן ב-4 בדצמבר 2026</p>
+  <p class="sub">עודכן ב-13 בדצמבר 2026</p>
+  <nav><a href="#en" lang="en">English</a> · <a href="#fr" lang="fr">Français</a> · <a href="#es" lang="es">Español</a></nav>
 
   <p class="headline">האפליקציה אינה אוספת מידע, אינה משתפת מידע, ואין לה שרת. מפתח
   האפליקציה אינו מקבל דבר.</p>
@@ -59,12 +61,13 @@
   <h2>מה נשמר, ואיפה</h2>
   <ul>
     <li><strong>תשובות הטופס</strong> — נשמרות במכשיר בלבד, במסד נתונים פרטי של האפליקציה.</li>
-    <li><strong>התמונות</strong> — נשמרות בגלריית המכשיר, בתיקייה <code>DCIM/דף ביקור</code>.
+    <li><strong>התמונות</strong> — נשמרות בגלריית המכשיר, בתיקייה על שם האפליקציה תחת <code>DCIM</code>.
     הן נשארות במכשיר גם אם האפליקציה תוסר.<br>
     <strong>באייפון</strong> התמונות נשמרות בתוך האפליקציה עצמה, ולא באפליקציית התמונות.
     הסרת האפליקציה מוחקת אותן; ייצוא הארכיון בהגדרות הוא הדרך לשמור אותן או להעבירן.</li>
     <li><strong>כתובת המייל למשלוח</strong> — נשמרת במכשיר בלבד, ומשמשת רק כדי למלא מראש את
     שדה הנמען באפליקציית הדואר.</li>
+    <li><strong>המדינה והשפה שבחרתם</strong> — נשמרות במכשיר בלבד.</li>
     <li><strong>קבצי ה-PDF</strong> — נוצרים במכשיר ונמחקים אוטומטית לאחר 30 יום. המקור —
     התשובות והתמונות — נשאר.</li>
     <li><strong>גיבוי</strong> — נתוני האפליקציה אינם נכללים בגיבוי הענן של Google. בהעברה
@@ -77,10 +80,20 @@
   משם ההודעה נשלחת על ידכם, מהחשבון שלכם. האפליקציה עצמה אינה מתחברת לאינטרנט — היא כלל
   אינה מבקשת הרשאת גישה לרשת.</p>
 
+  <h2>שמות רחובות</h2>
+  <p>רשימות הערים והרחובות של ישראל כלולות באפליקציה. בצרפת, ספרד, בריטניה וארה״ב רשימת
+  הרחובות גדולה מדי, ולכן היא יורדת כשבוחרים את המדינה — על ידי Google Play או חנות
+  האפליקציות של Apple, באותה דרך שבה הן מורידות עדכון לאפליקציה. האפליקציה עצמה אינה
+  מתחברת לשום שרת, ודבר ממה שמקלידים בה אינו נשלח. מקורות הנתונים ורישיונותיהם מפורטים
+  ב<a href="licences.html">דף הרישיונות</a>.</p>
+
   <h2>הרשאות</h2>
   <ul>
     <li><strong>מצלמה</strong> — ההרשאה היחידה שהאפליקציה מבקשת, וההרשאה נדרשת רק כדי לצלם
     את הנכס. היא מתבקשת ברגע שנלחץ כפתור הצילום, ולא לפני כן.</li>
+    <li>באנדרואיד, ספריית ההורדות של Google Play מוסיפה חמש הרשאות שאינן מוצגות למשתמש
+    (שירות ברקע, מניעת שינה, מצב הרשת, הפעלה אחרי אתחול) — כדי שהורדת רשימת הרחובות
+    תושלם גם כשיוצאים מהאפליקציה. אין ביניהן הרשאת גישה לאינטרנט.</li>
     <li>אין בקשת הרשאת מיקום. המצפן מציג צפון מגנטי, שאינו דורש מיקום.</li>
     <li>אין בקשת הרשאת אחסון. התמונות נשמרות דרך מנגנון המדיה של אנדרואיד, שאינו דורש
     הרשאה. באייפון הן נשמרות באחסון של האפליקציה, וגם שם לא נדרשת הרשאה.</li>
@@ -92,19 +105,20 @@
   <h2>שאלות</h2>
   <p>אפשר לפנות אל מפתח האפליקציה בכתובת <a href="mailto:eyal.vosk@evinced.net">eyal.vosk@evinced.net</a>.</p>
 
-  <div class="en">
+  <div class="ltr" id="en" lang="en">
     <h2>Privacy policy (English)</h2>
     <p><strong>This app collects no data, shares no data, and has no server. The developer
     receives nothing.</strong></p>
     <ul>
       <li><strong>Form answers</strong> stay on the device, in the app's private database.</li>
-      <li><strong>Photos</strong> are written to the device's own gallery, under
-      <code>DCIM/דף ביקור</code>, and remain there even if the app is uninstalled.
+      <li><strong>Photos</strong> are written to the device's own gallery, in a folder named
+      after the app under <code>DCIM</code>, and remain there even if the app is uninstalled.
       <strong>On iPhone</strong> photos are kept inside the app itself, not in the Photos
       library. Deleting the app deletes them; the archive export in Settings is how to keep
       or move them.</li>
       <li><strong>The recipient email address</strong> is stored on the device only, and is
       used to pre-fill the recipient field in whichever mail app the user picks.</li>
+      <li><strong>The country and languages you choose</strong> are stored on the device only.</li>
       <li><strong>Generated PDFs</strong> are created on the device and pruned after 30
       days. The originals they were made from are kept.</li>
       <li><strong>Backup:</strong> the app's data is excluded from Google cloud backup. A
@@ -115,13 +129,104 @@
     <p>At the end of a visit the app prepares two PDFs and hands them to the user's own mail
     app. The message is then sent by the user, from their own account. The app makes no
     network requests of any kind — it does not declare the internet permission.</p>
-    <p><strong>Permissions:</strong> camera only, requested at the moment the camera button
-    is first pressed. No location (the compass uses magnetic north). No storage permission
-    (photos go through MediaStore on Android, and into the app's own storage on iPhone).</p>
+    <p><strong>Street names:</strong> Israel's towns and streets are inside the app. For
+    France, Spain, the United Kingdom and the United States the street list is too large, so
+    it is downloaded when that country is chosen — by Google Play or Apple's App Store, the
+    same way they deliver an app update. The app itself contacts no server, and nothing
+    typed into it is sent anywhere. The data sources and their licences are listed on the
+    <a href="licences.html">licences page</a>.</p>
+    <p><strong>Permissions:</strong> the camera is the only permission the app asks for,
+    at the moment the camera button is first pressed. No location (the compass uses
+    magnetic north). No storage permission (photos go through MediaStore on Android, and
+    into the app's own storage on iPhone). On Android, Google Play's download library adds
+    five permissions the user is never asked about — a background service, keeping the
+    phone awake, network state, and restarting after a reboot — so that a street-list
+    download finishes even if the app is left. None of them is internet access.</p>
     <p>Questions: <a href="mailto:eyal.vosk@evinced.net">eyal.vosk@evinced.net</a></p>
   </div>
 
-  <footer>דף ביקור · com.evworks.propertyvisit</footer>
+  <div class="ltr" id="fr" lang="fr">
+    <h2>Politique de confidentialité (français)</h2>
+    <p><strong>Cette application ne collecte aucune donnée, n'en partage aucune et n'a pas
+    de serveur. Le développeur ne reçoit rien.</strong></p>
+    <ul>
+      <li><strong>Les réponses au formulaire</strong> restent sur l'appareil, dans la base de
+      données privée de l'application.</li>
+      <li><strong>Les photos</strong> sont enregistrées dans la galerie de l'appareil, dans un
+      dossier au nom de l'application sous <code>DCIM</code>, et y restent même si
+      l'application est désinstallée. <strong>Sur iPhone</strong>, les photos sont gardées
+      dans l'application elle-même, pas dans Photos ; supprimer l'application les supprime,
+      et l'export d'archive dans les Réglages permet de les conserver ou de les transférer.</li>
+      <li><strong>L'adresse e-mail du destinataire</strong> est enregistrée sur l'appareil
+      uniquement, pour préremplir le destinataire dans l'application de messagerie choisie.</li>
+      <li><strong>Le pays et les langues choisis</strong> sont enregistrés sur l'appareil uniquement.</li>
+      <li><strong>Les PDF</strong> sont créés sur l'appareil et supprimés après 30 jours ;
+      les réponses et les photos d'origine sont conservées.</li>
+      <li><strong>Sauvegarde :</strong> les données de l'application sont exclues de la
+      sauvegarde Google dans le cloud ; un transfert direct d'appareil à appareil les emporte
+      avec vos autres fichiers. <strong>Sur iPhone</strong>, les visites et les photos sont
+      exclues des sauvegardes iCloud et sur ordinateur.</li>
+    </ul>
+    <p>À la fin d'une visite, l'application prépare deux PDF et les confie à votre
+    application de messagerie. Le message est ensuite envoyé par vous, depuis votre propre
+    compte. L'application ne fait aucune requête réseau et ne déclare pas l'autorisation
+    d'accès à Internet.</p>
+    <p><strong>Noms de rue :</strong> pour la France, l'Espagne, le Royaume-Uni et les
+    États-Unis, la liste des rues est téléchargée quand le pays est choisi — par Google Play
+    ou l'App Store d'Apple, comme une mise à jour de l'application. L'application elle-même
+    ne contacte aucun serveur, et rien de ce qui y est saisi n'est envoyé. Les sources des
+    données et leurs licences figurent sur la <a href="licences.html">page des licences</a>.</p>
+    <p><strong>Autorisations :</strong> l'appareil photo est la seule autorisation demandée,
+    au premier appui sur le bouton photo. Pas de localisation (la boussole indique le nord
+    magnétique), pas d'autorisation de stockage. Sur Android, la bibliothèque de
+    téléchargement de Google Play ajoute cinq autorisations qui ne sont jamais demandées à
+    l'utilisateur — service en arrière-plan, maintien de l'appareil éveillé, état du réseau,
+    reprise après redémarrage — pour qu'un téléchargement de rues aboutisse même si l'on
+    quitte l'application. Aucune ne donne accès à Internet.</p>
+    <p>Questions : <a href="mailto:eyal.vosk@evinced.net">eyal.vosk@evinced.net</a></p>
+  </div>
+
+  <div class="ltr" id="es" lang="es">
+    <h2>Política de privacidad (español)</h2>
+    <p><strong>Esta aplicación no recoge datos, no comparte datos y no tiene servidor. El
+    desarrollador no recibe nada.</strong></p>
+    <ul>
+      <li><strong>Las respuestas del formulario</strong> se quedan en el dispositivo, en la
+      base de datos privada de la aplicación.</li>
+      <li><strong>Las fotos</strong> se guardan en la galería del dispositivo, en una carpeta
+      con el nombre de la aplicación dentro de <code>DCIM</code>, y siguen ahí aunque se
+      desinstale la aplicación. <strong>En iPhone</strong> las fotos se guardan dentro de la
+      propia aplicación, no en Fotos; al borrar la aplicación se borran, y la exportación del
+      archivo en Ajustes sirve para conservarlas o moverlas.</li>
+      <li><strong>La dirección de correo del destinatario</strong> se guarda solo en el
+      dispositivo, para rellenar el destinatario en la aplicación de correo que elija.</li>
+      <li><strong>El país y los idiomas elegidos</strong> se guardan solo en el dispositivo.</li>
+      <li><strong>Los PDF</strong> se crean en el dispositivo y se eliminan a los 30 días; las
+      respuestas y fotos originales se conservan.</li>
+      <li><strong>Copia de seguridad:</strong> los datos de la aplicación quedan fuera de la
+      copia en la nube de Google; una transferencia directa entre dispositivos los lleva con
+      el resto de sus archivos. <strong>En iPhone</strong> las visitas y las fotos quedan
+      fuera de las copias de iCloud y del ordenador.</li>
+    </ul>
+    <p>Al terminar una visita, la aplicación prepara dos PDF y los pasa a su aplicación de
+    correo. El mensaje lo envía usted, desde su propia cuenta. La aplicación no hace ninguna
+    petición de red y no declara el permiso de acceso a Internet.</p>
+    <p><strong>Nombres de calles:</strong> para Francia, España, el Reino Unido y Estados
+    Unidos, la lista de calles se descarga al elegir el país — la descarga la hace Google
+    Play o el App Store de Apple, igual que una actualización de la aplicación. La aplicación
+    no se conecta a ningún servidor y nada de lo que se escribe en ella se envía. Las fuentes
+    de los datos y sus licencias están en la <a href="licences.html">página de licencias</a>.</p>
+    <p><strong>Permisos:</strong> la cámara es el único permiso que pide la aplicación, al
+    pulsar por primera vez el botón de la cámara. Sin ubicación (la brújula indica el norte
+    magnético) y sin permiso de almacenamiento. En Android, la biblioteca de descargas de
+    Google Play añade cinco permisos que nunca se piden al usuario — servicio en segundo
+    plano, mantener el dispositivo activo, estado de la red y reanudar tras reiniciar — para
+    que una descarga de calles termine aunque se salga de la aplicación. Ninguno da acceso a
+    Internet.</p>
+    <p>Preguntas: <a href="mailto:eyal.vosk@evinced.net">eyal.vosk@evinced.net</a></p>
+  </div>
+
+  <footer>דף ביקור · Property Visit · com.evworks.propertyvisit · <a href="licences.html">Licences</a></footer>
 </main>
 </body>
 </html>
