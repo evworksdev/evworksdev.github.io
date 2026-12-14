@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Visit — data sources and licences</title>
+<style>
+  :root { --ground: #EEF2F5; --surface: #FFFFFF; --accent: #14508C; --ink: #0F1720; --muted: #64748B; --rule: #CBD5DF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2.5rem 1.25rem 4rem; background: var(--ground); color: var(--ink);
+         font-family: system-ui, sans-serif; line-height: 1.6; font-size: 16px; }
+  main { max-width: 44rem; margin: 0 auto; background: var(--surface); border: 1px solid var(--rule);
+         border-radius: 12px; padding: 2rem 1.75rem; }
+  h1 { font-size: 1.5rem; margin: 0 0 0.25rem; color: var(--accent); }
+  .sub { color: var(--muted); margin: 0 0 1.75rem; font-size: 0.9375rem; }
+  h2 { font-size: 1.0625rem; margin: 2rem 0 0.5rem; }
+  p { margin: 0 0 0.85rem; }
+  .credit { border-inline-start: 3px solid var(--accent); padding-inline-start: 1rem; }
+  footer { color: var(--muted); font-size: 0.875rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Property Visit — data sources and licences</h1>
+  <p class="sub">Town and street suggestions, and the software inside the app. Updated 13 December 2026.</p>
+
+  <p>The app suggests towns and streets from official open data, copied into the app or
+  into a download per country. Nothing typed into the app is sent anywhere. Each source is
+  credited here in the form its licence asks for.</p>
+
+  <h2>Israel</h2>
+  <p class="credit">Localities and streets: data.gov.il, the Israeli government open-data
+  site (dataset 321), free for public use. Data as of 13 December 2026.</p>
+
+  <h2>France</h2>
+  <p class="credit">Communes: INSEE Code officiel géographique, via geo.api.gouv.fr. Streets:
+  Base Adresse Nationale. Both under the Licence Ouverte / Open Licence 2.0 (Etalab). Data
+  last updated 13 December 2026.</p>
+
+  <h2>Spain</h2>
+  <p class="credit">Elaboración propia con datos extraídos del sitio web del INE: www.ine.es.
+  Municipios and population: Cifras oficiales de población del Padrón municipal (1 January
+  2026). Streets: Callejero del Censo Electoral (July 2026). Licensed CC BY 4.0. Street
+  names were re-cased and their articles moved to the front; town names have their leading
+  article put back.</p>
+
+  <h2>United Kingdom</h2>
+  <p class="credit">Contains OS data © Crown copyright and database right 2026. Contains
+  Royal Mail data © Royal Mail copyright and database right 2026. Contains National
+  Statistics data © Crown copyright and database right 2026. Northern Ireland settlements:
+  Source: NISRA, Census 2021. All under the Open Government Licence v3.0.</p>
+
+  <h2>United States</h2>
+  <p class="credit">Source: U.S. Census Bureau, 2026 geographic data and 2020–2024
+  American Community Survey population estimates. Public domain. This app is not endorsed
+  or certified by the Census Bureau.</p>
+
+  <h2>Software and fonts</h2>
+  <ul>
+    <li>Heebo typeface — SIL Open Font License 1.1.</li>
+    <li>PdfBox-Android — Apache License 2.0.</li>
+    <li>AndroidX, Jetpack Compose, CameraX, Room, kotlinx.serialization — Apache License 2.0.</li>
+    <li>Google Play Asset Delivery library — Android Software Development Kit License.</li>
+  </ul>
+
+  <footer>Property Visit · com.evworks.propertyvisit</footer>
+</main>
+</body>
+</html>
