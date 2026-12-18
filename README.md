@@ -21,4 +21,4 @@ Privacy policy: <https://evworksdev.github.io/privacy/proteus/> — still served
 its own project repo. That URL is quoted in the merchant profile, the live Play
 listing and the AdMob consent message, so moving it is a sequenced job of its own.
 
-Contact: evworks.dev@gmail.com
+Contact: hello@evworks.dev
