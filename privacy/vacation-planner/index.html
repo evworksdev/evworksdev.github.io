@@ -22,7 +22,7 @@
      as a copy at evworksdev/evworksdev.github.io → /privacy/vacation-planner/.
      Edit here, then copy. -->
 <h1>Vacation Planner — Privacy Policy</h1>
-<p class="muted">Effective date: <strong>19 December 2026</strong> ·
+<p class="muted">Effective date: <strong>22 December 2026</strong> ·
 App: <code>com.evworks.vacationplanner</code> · Publisher: EVWorks.Dev</p>
 
 <p>Vacation Planner tracks flight prices for trips you save and notifies you when a
@@ -36,7 +36,8 @@ delete it.</p>
 <ul>
   <li><strong>An account is required</strong> — an email address and password.</li>
   <li><strong>We store your saved searches</strong> (routes, dates, travellers' ages,
-  budget) so we can check prices for you twice a day.</li>
+  budget) so we can check prices for you twice a day. A search is kept until its last
+  departure date, and at most 90 days unless you renew it.</li>
   <li><strong>Flight-price lookups go to Travelpayouts/Aviasales</strong> with the route,
   dates and currency only — never your email, name or account ID.</li>
   <li><strong>Push notifications use Firebase Cloud Messaging</strong> (Google).</li>
@@ -65,15 +66,20 @@ delete it.</p>
     preferences, budget and currency</td>
     <td>To run the price checks you asked for. Ages are needed because airlines
     price children and infants differently.</td>
-    <td>You delete the search or your account. A saved search also ends on its
-    own after 14 days (or when its travel dates pass); unless you renew it
-    within a day, it and its price history are deleted automatically</td>
+    <td>You delete the search or your account. Otherwise a saved search is kept until
+    its <strong>last departure date, and at most 90 days</strong> from the day you saved
+    or last renewed it. If you change its travel dates, its end moves with them, within
+    the same 90 days. When it ends, we stop checking prices. If its travel dates haven't
+    passed, you then have a day to renew it for up to another 90 days. If it isn't
+    renewed, the search, including the travellers' ages, its price history and its
+    record of alerts are deleted automatically within three days of its end</td>
   </tr>
   <tr>
     <td><strong>Price history</strong> for each saved search, and a record of
     alerts sent</td>
     <td>The price-trend chart, and not alerting you twice for the same price</td>
-    <td>Deleted with the search or your account</td>
+    <td>Deleted with the search or your account. Prices older than 180 days are
+    deleted even if the search is still running</td>
   </tr>
   <tr>
     <td><strong>Push token</strong> (a random ID issued by Firebase for your
